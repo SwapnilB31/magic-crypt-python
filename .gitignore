@@ -20,7 +20,7 @@ dist/
 *.jar
 
 # Maven
-target/
+target/debug/
 dist/
 
 # JetBrains IDE
@@ -47,4 +47,6 @@ Thumbs.db
 *.flv
 *.mov
 *.wmv
+
+.vscode/
 
